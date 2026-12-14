@@ -37,9 +37,10 @@ armazenado neste repositório.
 
 ## Como visualizar
 
-A demonstração online abre a página diretamente. Ao entrar, pressione **Espaço** no
-teclado para iniciar a sequência de legendas. Não é necessário instalar nada nem copiar
-código para simplesmente assistir à experiência.
+A demonstração online abre a página diretamente. Para iniciar a sequência de legendas,
+pressione **Espaço** no teclado ou toque/clique em uma área livre da página. A própria tela
+mostra essa orientação ao visitante. O link do Spotify continua funcionando normalmente.
+Não é necessário instalar nada nem copiar código para assistir à experiência.
 
 ## Como consultar ou copiar o código
 

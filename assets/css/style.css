@@ -60,7 +60,35 @@ body{min-height:100vh;overflow:hidden;display:flex;align-items:center;justify-co
 .spotify svg{width:30px;height:30px;fill:#07170d}
 
 .lyrics-area{position:relative;width:100%;min-height:205px;display:grid;place-items:center;margin-top:24px;padding:0 20px}
-.lyric{max-width:96%;min-height:2.9em;text-align:center;text-wrap:balance;font-size:clamp(21px,2.55vw,30px);font-weight:700;letter-spacing:.15px;line-height:1.55;color:#f1edff;text-shadow:0 0 4px rgba(255,255,255,.4),0 0 18px rgba(177,151,255,.28);white-space:normal;overflow-wrap:anywhere;opacity:0;transform:translateY(8px);filter:blur(3px);transition:opacity .48s cubic-bezier(.22,.75,.25,1),transform .65s cubic-bezier(.16,1,.3,1),filter .65s ease}
+
+.start-hint{
+  grid-area:1/1;
+  position:relative;
+  z-index:2;
+  max-width:95%;
+  padding:11px 19px;
+  border:1px solid rgba(193,172,255,.34);
+  border-radius:999px;
+  background:rgba(13,12,32,.46);
+  color:rgba(239,233,255,.9);
+  font:600 12px/1.55 Montserrat,Arial,sans-serif;
+  letter-spacing:.045em;
+  text-align:center;
+  text-wrap:balance;
+  text-shadow:0 0 12px rgba(193,172,255,.3);
+  box-shadow:inset 0 0 18px rgba(153,127,220,.06),0 0 22px rgba(0,0,0,.12);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  cursor:pointer;
+  touch-action:manipulation;
+  animation:hintBreath 2.8s ease-in-out infinite;
+  transition:opacity .35s ease,visibility .35s ease,transform .35s ease,border-color .25s ease;
+}
+.start-hint:hover{border-color:rgba(220,209,255,.62);transform:translateY(-2px)}
+.start-hint:focus-visible{outline:2px solid rgba(226,216,255,.9);outline-offset:4px}
+body.playing .start-hint{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(5px)}
+@keyframes hintBreath{0%,100%{opacity:.72}50%{opacity:1}}
+.lyric{grid-area:1/1;position:relative;z-index:1;pointer-events:none;max-width:96%;min-height:2.9em;text-align:center;text-wrap:balance;font-size:clamp(21px,2.55vw,30px);font-weight:700;letter-spacing:.15px;line-height:1.55;color:#f1edff;text-shadow:0 0 4px rgba(255,255,255,.4),0 0 18px rgba(177,151,255,.28);white-space:normal;overflow-wrap:anywhere;opacity:0;transform:translateY(8px);filter:blur(3px);transition:opacity .48s cubic-bezier(.22,.75,.25,1),transform .65s cubic-bezier(.16,1,.3,1),filter .65s ease}
 .lyric.show{opacity:1;transform:translateY(0);filter:blur(0)}
 .lyric-word{display:inline-block;white-space:pre;opacity:0;transform:translate3d(0,.24em,0) scale(.985);filter:blur(7px);animation:wordBloom .9s cubic-bezier(.16,1,.3,1) both;will-change:opacity,transform,filter}
 @keyframes wordBloom{0%{opacity:0;transform:translate3d(0,.24em,0) scale(.985);filter:blur(7px);text-shadow:0 0 16px rgba(207,190,255,.65)}58%{opacity:.88;filter:blur(1.2px)}100%{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0);text-shadow:0 0 4px rgba(255,255,255,.4),0 0 18px rgba(177,151,255,.28)}}
@@ -98,6 +126,7 @@ body.playing .bar{opacity:.85;animation:pulse var(--speed) ease-in-out infinite 
   .spotify{width:38px;height:38px}
   .spotify svg{width:23px}
   .lyrics-area{min-height:190px;margin-top:19px;padding:0 5px}
+  .start-hint{padding:10px 14px;font-size:11px;letter-spacing:.025em}
   .lyric{max-width:100%;font-size:clamp(19px,5.2vw,24px);line-height:1.55;min-height:3.2em}
   .wave-wrap{margin-top:0;height:35px}
   .uranus-scene{width:190px;right:-74px;top:auto;bottom:13vh;opacity:.58}
@@ -105,4 +134,5 @@ body.playing .bar{opacity:.85;animation:pulse var(--speed) ease-in-out infinite 
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
+  .start-hint{animation:none!important}
 }
