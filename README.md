@@ -12,9 +12,9 @@ Uma experiência de legendas traduzidas de Zom Marie, com atmosfera cósmica e a
 
 <a href="https://livia-garciaa.github.io/STILL-MISSING-YOU/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Cenário cósmico e planeta"></a>
 
-[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/STILL-MISSING-YOU/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+[▶ Assistir à demonstração (até 10 s · Full HD)](https://livia-garciaa.github.io/STILL-MISSING-YOU/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
 
-<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
+<sub>Captura do projeto em execução · Full HD (1920 × 1080) · Demonstração sem áudio</sub>
 
 </div>
 
