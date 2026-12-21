@@ -1,29 +1,24 @@
 <div align="center">
 
-# LIMEN Archive
+<a href="https://github.com/livia-garciaa"><img src="https://raw.githubusercontent.com/livia-garciaa/livia-garciaa/main/limen-banner.png" width="560" alt="LIMEN · Lab Criativo"></a>
 
-### ล้านปีแสง (Still Missing You) — Zom Marie
+# ✦ STILL MISSING YOU ✦
 
-Uma experiência visual de legendas traduzidas, com atmosfera cósmica e animações suaves.
+Uma experiência de legendas traduzidas de Zom Marie, com atmosfera cósmica e animações suaves.
 
-**LIMEN Archive · Traduções visuais · 2026**
+**LIMEN · Lab Criativo** &nbsp;·&nbsp; Tradução visual &nbsp;·&nbsp; 2026
+
+[**✧ Acessar o projeto**](https://livia-garciaa.github.io/STILL-MISSING-YOU/) &nbsp;·&nbsp; [**Ver código-fonte**](https://github.com/livia-garciaa/STILL-MISSING-YOU/tree/main) &nbsp;·&nbsp; [**Baixar ZIP**](https://github.com/livia-garciaa/STILL-MISSING-YOU/archive/refs/heads/main.zip)
+
+<a href="https://livia-garciaa.github.io/STILL-MISSING-YOU/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Cenário cósmico e planeta"></a>
+
+[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/STILL-MISSING-YOU/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+
+<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
 
 </div>
 
-<p align="center">
-  <a href="https://livia-garciaa.github.io/limen-archive-still-missing-you/"><img src="https://img.shields.io/badge/▶%20VISUALIZAR%20PROJETO-8065c9?style=for-the-badge&labelColor=171329" alt="Visualizar projeto"></a>
-  <a href="https://github.com/livia-garciaa/limen-archive-still-missing-you/tree/main"><img src="https://img.shields.io/badge/⌘%20VER%20E%20COPIAR%20CÓDIGO-F0C9E6?style=for-the-badge&labelColor=171329" alt="Ver código-fonte"></a>
-  <a href="https://github.com/livia-garciaa/limen-archive-still-missing-you/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/↓%20BAIXAR%20ZIP-8EBBD8?style=for-the-badge&labelColor=171329" alt="Baixar projeto em ZIP"></a>
-</p>
-
-> **Demonstração:** o botão “Visualizar projeto” abre a página diretamente no navegador.
-> Para ativá-lo, publique este repositório pelo GitHub Pages em **Settings → Pages**,
-> selecionando `Deploy from a branch`, `main` e `/ (root)`. Depois que o GitHub concluir
-> a publicação, o botão abre o `index.html` sem precisar baixar ou copiar arquivos.
-
 ---
-
-![Arte do projeto](assets/images/uranus-rings.png)
 
 ## Sobre o projeto
 
@@ -44,7 +39,7 @@ Não é necessário instalar nada nem copiar código para assistir à experiênc
 
 ## Como consultar ou copiar o código
 
-Use **Ver e copiar código** para abrir os arquivos no GitHub. Você pode entrar em `index.html`,
+Use **Ver código-fonte** para abrir os arquivos no GitHub. Você pode entrar em `index.html`,
 `assets/css/style.css` ou `assets/js/script.js` para ler e copiar cada arquivo pelo próprio GitHub. O botão
 **Baixar ZIP** baixa uma cópia completa do projeto para consulta local.
 
@@ -52,10 +47,10 @@ A licença permite visualização e cópia local para estudo individual. Ela nã
 republicar, redistribuir ou reutilizar os materiais originais em outro projeto sem
 permissão por escrito. Consulte `LICENSE`.
 
-## Organização dos arquivos
+## ✧ Organização dos arquivos
 
 ```text
-limen-archive-still-missing-you/
+STILL-MISSING-YOU/
 ├── assets/
 │   ├── css/
 │   │   └── style.css
@@ -64,6 +59,7 @@ limen-archive-still-missing-you/
 │   ├── js/
 │   │   └── script.js
 │   └── favicon.svg
+├── docs/apresentacao/      # Imagem e vídeo
 ├── .gitignore
 ├── .nojekyll
 ├── index.html
@@ -78,16 +74,9 @@ limen-archive-still-missing-you/
 - CSS3 (animações e layout responsivo)
 - JavaScript puro
 
-## Publicar com GitHub Pages
+## GitHub Pages
 
-1. Crie um repositório público chamado `limen-archive-still-missing-you` na conta `livia-garciaa`.
-2. Envie **o conteúdo desta pasta** para a raiz do repositório (não envie a pasta externa
-   como uma subpasta).
-3. Abra **Settings → Pages**.
-4. Em *Build and deployment*, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)`, depois salve.
-6. Aguarde a publicação terminar. O botão de visualização usará este endereço:
-   `https://livia-garciaa.github.io/limen-archive-still-missing-you/`
+O projeto está publicado em [https://livia-garciaa.github.io/STILL-MISSING-YOU/](https://livia-garciaa.github.io/STILL-MISSING-YOU/), pela branch `main` e pasta raiz. Para executar localmente, abra `index.html` no navegador.
 
 ## Recursos externos
 
