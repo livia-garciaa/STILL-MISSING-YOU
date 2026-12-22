@@ -102,3 +102,9 @@ Os materiais originais do LIMEN Archive são regidos por [`LICENSE`](LICENSE).
 *Feito com cuidado, linha por linha.*
 
 </div>
+
+## Testes
+
+Na raiz do projeto, execute `node --test testes/arquivos.cjs` com Node.js instalado. O teste confere os arquivos locais referenciados pelo HTML, IDs duplicados e a sintaxe dos scripts. A experiência visual e as interações ainda devem ser conferidas no navegador.
+
+Essas verificações são executadas automaticamente pelo [GitHub Actions](https://github.com/livia-garciaa/STILL-MISSING-YOU/actions/workflows/testes.yml).
